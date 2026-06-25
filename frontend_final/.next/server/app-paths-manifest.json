@@ -1,0 +1,8 @@
+{
+  "/alertes/page": "app/alertes/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/terrain/page": "app/terrain/page.js",
+  "/saisie-import/page": "app/saisie-import/page.js",
+  "/suivi/page": "app/suivi/page.js",
+  "/administration/page": "app/administration/page.js"
+}
